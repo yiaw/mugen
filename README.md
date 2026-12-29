@@ -1,6 +1,6 @@
-<p align="center"><img src="assets/logo.svg" width="96" alt="SETORG Muse logo"></p>
+<p align="center"><img src="assets/logo.svg" width="96" alt="Mugen logo"></p>
 
-# SETORG Muse
+# Mugen
 
 Open-source command center for coordinating many AI agents from one screen: agent roster with status, task dispatch, replies, and a work-route log.
 
@@ -10,11 +10,11 @@ Open-source command center for coordinating many AI agents from one screen: agen
 
 > Status: v0.1, working demo included. This repository contains no accounts, sessions, cookies, or credentials. Demo data is labelled as demo data.
 
-![SETORG Muse dashboard in demo mode](docs/screenshot.png)
+![Mugen dashboard in demo mode](docs/screenshot.png)
 
-<img src="docs/screenshot-mobile.png" alt="SETORG Muse on a phone, bottom navigation" width="300" />
+<img src="docs/screenshot-mobile.png" alt="Mugen on a phone, bottom navigation" width="300" />
 
-Running one agent is easy. Running a team of agents means answering, at a glance: who is alive, who is busy, what was sent, what came back, and where work is stuck. SETORG Muse is the dashboard for that job.
+Running one agent is easy. Running a team of agents means answering, at a glance: who is alive, who is busy, what was sent, what came back, and where work is stuck. Mugen is the dashboard for that job.
 
 ## Connect your own backend
 
